@@ -24,9 +24,12 @@ node main.js
 ---
 
 ## Структура проекта
-Lab03/
-├── main.js     # Массив транзакций + все функции + тесты
-└── README.md   # Отчёт
+
+lab01-javascript/
+├── index.html   # HTML-страница с подключением скрипта
+├── script.js    # Основной JavaScript-файл
+└── README.md    # Отчёт
+
 
 ---
 
